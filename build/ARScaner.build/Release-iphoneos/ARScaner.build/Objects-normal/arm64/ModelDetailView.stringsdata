@@ -1,0 +1,40 @@
+{
+  "source": "/Users/fahad/Desktop/laboratory/ARScaner/ARScaner/ModelDetailView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Delete this scan?",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 27
+        }
+      },
+      {
+        "comment": "",
+        "key": "Delete",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 28
+        }
+      },
+      {
+        "comment": "",
+        "key": "The 3D model will be permanently removed.",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 29
+        }
+      },
+      {
+        "comment": "",
+        "key": "View in AR",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 35
+        }
+      }
+    ]
+  },
+  "version": 1
+}

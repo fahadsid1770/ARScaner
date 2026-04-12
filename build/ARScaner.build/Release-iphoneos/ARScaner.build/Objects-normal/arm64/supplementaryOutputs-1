@@ -1,0 +1,12 @@
+{
+  "/Users/fahad/Desktop/laboratory/ARScaner/ARScaner/AppSettings.swift" : {
+    "abi-baseline-json" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Release-iphoneos/ARScaner.build/Objects-normal/arm64/ARScaner.abi.json",
+    "const-values" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Release-iphoneos/ARScaner.build/Objects-normal/arm64/ARScaner-primary.swiftconstvalues",
+    "dependencies" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Release-iphoneos/ARScaner.build/Objects-normal/arm64/ARScaner-primary.d",
+    "diagnostics" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Release-iphoneos/ARScaner.build/Objects-normal/arm64/ARScaner-primary.dia",
+    "objc-header" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Release-iphoneos/ARScaner.build/Objects-normal/arm64/ARScaner-Swift.h",
+    "swiftdoc" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Release-iphoneos/ARScaner.build/Objects-normal/arm64/ARScaner.swiftdoc",
+    "swiftmodule" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Release-iphoneos/ARScaner.build/Objects-normal/arm64/ARScaner.swiftmodule",
+    "swiftsourceinfo" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Release-iphoneos/ARScaner.build/Objects-normal/arm64/ARScaner.swiftsourceinfo"
+  }
+}

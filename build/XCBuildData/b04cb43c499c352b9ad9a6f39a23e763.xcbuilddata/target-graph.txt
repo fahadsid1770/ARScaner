@@ -1,0 +1,2 @@
+Target dependency graph (1 target)
+Target 'ARScaner' in project 'ARScaner' (no dependencies)

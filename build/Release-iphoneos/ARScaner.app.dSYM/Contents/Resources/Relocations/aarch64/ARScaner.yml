@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/fahad/Desktop/laboratory/ARScaner/build/Release-iphoneos/ARScaner.app/ARScaner'
+relocations:     []
+...

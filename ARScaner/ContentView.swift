@@ -1,24 +1,14 @@
-//
-//  ContentView.swift
-//  ARScaner
-//
-//  Created by Fahad on 4/12/26.
-//
-
 import SwiftUI
 
-struct ContentView: View {
-    var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+public struct ContentView: View {
+    public var body: some View {
+        TabView {
+            ScannerView()
+                .tabItem { Label("Scanner", systemImage: "camera.viewfinder") }
+            GalleryView()
+                .tabItem { Label("Files", systemImage: "folder") }
+            SettingsView()
+                .tabItem { Label("Settings", systemImage: "gear") }
         }
-        .padding()
     }
-}
-
-#Preview {
-    ContentView()
 }
