@@ -1,0 +1,16 @@
+{
+  "source": "/Users/fahad/Desktop/laboratory/ARScaner/ARScaner/QualityBadge.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "%@  .  %@",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 9
+        }
+      }
+    ]
+  },
+  "version": 1
+}

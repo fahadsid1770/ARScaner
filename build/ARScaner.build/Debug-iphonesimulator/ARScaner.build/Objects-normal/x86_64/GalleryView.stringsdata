@@ -1,0 +1,144 @@
+{
+  "source": "/Users/fahad/Desktop/laboratory/ARScaner/ARScaner/GalleryView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Gallery",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 23
+        }
+      },
+      {
+        "comment": "",
+        "key": "Search scans...",
+        "location": {
+          "startingColumn": 52,
+          "startingLine": 24
+        }
+      },
+      {
+        "comment": "",
+        "key": "Delete Scan?",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 26
+        }
+      },
+      {
+        "comment": "",
+        "key": "Delete",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 27
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cancel",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 28
+        }
+      },
+      {
+        "comment": "",
+        "key": "The 3D model file will be permanently removed.",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 29
+        }
+      },
+      {
+        "comment": "",
+        "key": "No Scans Yet",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 37
+        }
+      },
+      {
+        "comment": "",
+        "key": "Head to the Scanner tab to create your first 3D model.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 38
+        }
+      },
+      {
+        "comment": "",
+        "key": "Delete",
+        "location": {
+          "startingColumn": 115,
+          "startingLine": 46
+        }
+      },
+      {
+        "comment": "",
+        "key": "Rename",
+        "location": {
+          "startingColumn": 119,
+          "startingLine": 49
+        }
+      },
+      {
+        "comment": "",
+        "key": "Share",
+        "location": {
+          "startingColumn": 99,
+          "startingLine": 50
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld scans . %@ used",
+        "location": {
+          "startingColumn": 95,
+          "startingLine": 54
+        }
+      },
+      {
+        "comment": "",
+        "key": "Rename Scan",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 70
+        }
+      },
+      {
+        "comment": "",
+        "key": "New Name",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 69
+        }
+      },
+      {
+        "comment": "",
+        "key": "Name",
+        "location": {
+          "startingColumn": 52,
+          "startingLine": 69
+        }
+      },
+      {
+        "comment": "",
+        "key": "Save",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 73
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cancel",
+        "location": {
+          "startingColumn": 74,
+          "startingLine": 78
+        }
+      }
+    ]
+  },
+  "version": 1
+}

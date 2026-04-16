@@ -1,0 +1,48 @@
+{
+  "source": "/Users/fahad/Desktop/laboratory/ARScaner/ARScaner/NamePromptSheet.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Name Your Scan",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 15
+        }
+      },
+      {
+        "comment": "",
+        "key": "Model Ready!",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 10
+        }
+      },
+      {
+        "comment": "",
+        "key": "Give your scan a name.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 11
+        }
+      },
+      {
+        "comment": "",
+        "key": "e.g. Coffee Mug...",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 12
+        }
+      },
+      {
+        "comment": "",
+        "key": "Save to Gallery",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 13
+        }
+      }
+    ]
+  },
+  "version": 1
+}

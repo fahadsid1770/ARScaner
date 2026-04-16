@@ -3,7 +3,8 @@ import UIKit
 import QuickLook
 
 struct ARQuickLookView: UIViewControllerRepresentable {
-    var url: URL
+    var scan: ScanModel
+    var url: URL { scan.modelURL }
     func makeUIViewController(context: Context) -> QLPreviewController {
         let c = QLPreviewController()
         c.dataSource = context.coordinator

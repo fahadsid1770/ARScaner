@@ -1,0 +1,23 @@
+{
+  "/Users/fahad/Desktop/laboratory/ARScaner/ARScaner/InfoLabel.swift" : {
+    "const-values" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/x86_64/InfoLabel.swiftconstvalues",
+    "dependencies" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/x86_64/InfoLabel.d",
+    "diagnostics" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/x86_64/InfoLabel.dia",
+    "object" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/x86_64/InfoLabel.o",
+    "swift-dependencies" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/x86_64/InfoLabel.swiftdeps"
+  },
+  "/Users/fahad/Desktop/laboratory/ARScaner/ARScaner/ModelDetailView.swift" : {
+    "const-values" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/x86_64/ModelDetailView.swiftconstvalues",
+    "dependencies" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/x86_64/ModelDetailView.d",
+    "diagnostics" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/x86_64/ModelDetailView.dia",
+    "object" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/x86_64/ModelDetailView.o",
+    "swift-dependencies" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/x86_64/ModelDetailView.swiftdeps"
+  },
+  "/Users/fahad/Desktop/laboratory/ARScaner/ARScaner/NamePromptSheet.swift" : {
+    "const-values" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/x86_64/NamePromptSheet.swiftconstvalues",
+    "dependencies" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/x86_64/NamePromptSheet.d",
+    "diagnostics" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/x86_64/NamePromptSheet.dia",
+    "object" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/x86_64/NamePromptSheet.o",
+    "swift-dependencies" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/x86_64/NamePromptSheet.swiftdeps"
+  }
+}

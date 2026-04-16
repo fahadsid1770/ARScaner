@@ -1,0 +1,32 @@
+{
+  "source": "/Users/fahad/Desktop/laboratory/ARScaner/ARScaner/ContentView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Scanner",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 7
+        }
+      },
+      {
+        "comment": "",
+        "key": "Files",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 9
+        }
+      },
+      {
+        "comment": "",
+        "key": "Settings",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 11
+        }
+      }
+    ]
+  },
+  "version": 1
+}

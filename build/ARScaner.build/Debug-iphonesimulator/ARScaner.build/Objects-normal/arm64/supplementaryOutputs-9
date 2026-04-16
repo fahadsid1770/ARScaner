@@ -1,0 +1,23 @@
+{
+  "/Users/fahad/Desktop/laboratory/ARScaner/ARScaner/ContentView.swift" : {
+    "const-values" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/arm64/ContentView.dia",
+    "object" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/arm64/ContentView.swiftdeps"
+  },
+  "/Users/fahad/Desktop/laboratory/ARScaner/ARScaner/ExportManager.swift" : {
+    "const-values" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/arm64/ExportManager.swiftconstvalues",
+    "dependencies" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/arm64/ExportManager.d",
+    "diagnostics" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/arm64/ExportManager.dia",
+    "object" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/arm64/ExportManager.o",
+    "swift-dependencies" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/arm64/ExportManager.swiftdeps"
+  },
+  "/Users/fahad/Desktop/laboratory/ARScaner/ARScaner/GalleryView.swift" : {
+    "const-values" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/arm64/GalleryView.swiftconstvalues",
+    "dependencies" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/arm64/GalleryView.d",
+    "diagnostics" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/arm64/GalleryView.dia",
+    "object" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/arm64/GalleryView.o",
+    "swift-dependencies" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Debug-iphonesimulator/ARScaner.build/Objects-normal/arm64/GalleryView.swiftdeps"
+  }
+}

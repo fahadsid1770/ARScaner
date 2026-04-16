@@ -8,6 +8,11 @@
     "pch" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Release-iphoneos/ARScaner.build/Objects-normal/arm64/ARScaner-primary-Bridging-header.pch",
     "swift-dependencies" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Release-iphoneos/ARScaner.build/Objects-normal/arm64/ARScaner-primary.swiftdeps"
   },
+  "/Users/fahad/Desktop/laboratory/ARScaner/ARScaner/ARPreviewView.swift" : {
+    "index-unit-output-path" : "/ARScaner.build/Release-iphoneos/ARScaner.build/Objects-normal/arm64/ARPreviewView.o",
+    "llvm-bc" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Release-iphoneos/ARScaner.build/Objects-normal/arm64/ARPreviewView.bc",
+    "object" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Release-iphoneos/ARScaner.build/Objects-normal/arm64/ARPreviewView.o"
+  },
   "/Users/fahad/Desktop/laboratory/ARScaner/ARScaner/ARQuickLookView.swift" : {
     "index-unit-output-path" : "/ARScaner.build/Release-iphoneos/ARScaner.build/Objects-normal/arm64/ARQuickLookView.o",
     "llvm-bc" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Release-iphoneos/ARScaner.build/Objects-normal/arm64/ARQuickLookView.bc",
@@ -37,6 +42,11 @@
     "index-unit-output-path" : "/ARScaner.build/Release-iphoneos/ARScaner.build/Objects-normal/arm64/ContentView.o",
     "llvm-bc" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Release-iphoneos/ARScaner.build/Objects-normal/arm64/ContentView.bc",
     "object" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Release-iphoneos/ARScaner.build/Objects-normal/arm64/ContentView.o"
+  },
+  "/Users/fahad/Desktop/laboratory/ARScaner/ARScaner/ExportManager.swift" : {
+    "index-unit-output-path" : "/ARScaner.build/Release-iphoneos/ARScaner.build/Objects-normal/arm64/ExportManager.o",
+    "llvm-bc" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Release-iphoneos/ARScaner.build/Objects-normal/arm64/ExportManager.bc",
+    "object" : "/Users/fahad/Desktop/laboratory/ARScaner/build/ARScaner.build/Release-iphoneos/ARScaner.build/Objects-normal/arm64/ExportManager.o"
   },
   "/Users/fahad/Desktop/laboratory/ARScaner/ARScaner/GalleryView.swift" : {
     "index-unit-output-path" : "/ARScaner.build/Release-iphoneos/ARScaner.build/Objects-normal/arm64/GalleryView.o",

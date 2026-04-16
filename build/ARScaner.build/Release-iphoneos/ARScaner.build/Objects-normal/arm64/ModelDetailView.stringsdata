@@ -7,7 +7,23 @@
         "key": "Delete this scan?",
         "location": {
           "startingColumn": 29,
-          "startingLine": 27
+          "startingLine": 58
+        }
+      },
+      {
+        "comment": "",
+        "key": "Export STL",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 33
+        }
+      },
+      {
+        "comment": "",
+        "key": "Export OBJ/GLB",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 46
         }
       },
       {
@@ -15,7 +31,7 @@
         "key": "Delete",
         "location": {
           "startingColumn": 20,
-          "startingLine": 28
+          "startingLine": 59
         }
       },
       {
@@ -23,7 +39,7 @@
         "key": "The 3D model will be permanently removed.",
         "location": {
           "startingColumn": 27,
-          "startingLine": 29
+          "startingLine": 60
         }
       },
       {
@@ -31,7 +47,7 @@
         "key": "View in AR",
         "location": {
           "startingColumn": 27,
-          "startingLine": 35
+          "startingLine": 66
         }
       }
     ]

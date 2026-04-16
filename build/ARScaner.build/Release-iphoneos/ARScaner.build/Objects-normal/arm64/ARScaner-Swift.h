@@ -344,6 +344,7 @@ extern "C" {
 #if __has_warning("-Watimport-in-framework-header")
 #pragma clang diagnostic ignored "-Watimport-in-framework-header"
 #endif
+@import UIKit;
 #endif
 
 #endif // defined(__OBJC__)
@@ -365,6 +366,29 @@ extern "C" {
 #endif
 
 #if defined(__OBJC__)
+
+@class NSCoder;
+@class UITapGestureRecognizer;
+@class UILongPressGestureRecognizer;
+@class UIPinchGestureRecognizer;
+@class UIRotationGestureRecognizer;
+@class UIPanGestureRecognizer;
+@class NSString;
+@class NSBundle;
+SWIFT_CLASS("_TtC8ARScaner16ARViewController")
+@interface ARViewController : UIViewController
+- (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder OBJC_DESIGNATED_INITIALIZER;
+- (void)viewDidLoad;
+- (void)dismissHints;
+- (void)handleTap:(UITapGestureRecognizer * _Nonnull)sender;
+- (void)handleLongPress:(UILongPressGestureRecognizer * _Nonnull)sender;
+- (void)resetMarkers;
+- (void)cycleUnit;
+- (void)handlePinch:(UIPinchGestureRecognizer * _Nonnull)gesture;
+- (void)handleRotation:(UIRotationGestureRecognizer * _Nonnull)gesture;
+- (void)handlePan:(UIPanGestureRecognizer * _Nonnull)gesture;
+- (nonnull instancetype)initWithNibName:(NSString * _Nullable)nibNameOrNil bundle:(NSBundle * _Nullable)nibBundleOrNil SWIFT_UNAVAILABLE;
+@end
 
 #endif // defined(__OBJC__)
 #if __has_attribute(external_source_symbol)

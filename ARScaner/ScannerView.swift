@@ -15,7 +15,6 @@ struct ScannerView: View {
     @State private var passCount = 0
     @State private var capturedFrames = 0
     @State private var frameTimer: Timer?
-    @State private var showTips = false
     @State private var showNamePrompt = false
     @State private var pendingScan: ScanModel?
     @State private var newScanName = ""
@@ -30,7 +29,6 @@ struct ScannerView: View {
                 Spacer()
                 bottomControls
             }
-            if showTips { ScanTipsOverlay(isShowing: $showTips) }
         }
         .onChange(of: session.state) { _, newState in handleStateChange(newState) }
         .alert("Error", isPresented: $showError) {
@@ -41,9 +39,6 @@ struct ScannerView: View {
 
     private var topBar: some View {
         HStack(alignment: .top) {
-            if session.state != .initializing && !isProcessing {
-                OverlayButton(icon: "questionmark.circle.fill") { showTips = true }
-            }
             Spacer()
             if session.state == .capturing {
                 HStack(spacing: 5) {
@@ -69,9 +64,10 @@ struct ScannerView: View {
                 case .initializing:
                     QualityBadge(quality: settings.captureQuality.rawValue, time: settings.captureQuality.estimatedTime)
                     ScanButton(label: "Start Session", color: .blue) { startSession() }
+                    tipsCard
                 case .ready:
                     ScanButton(label: "Detect Object", color: .orange) {
-                        session.startDetecting()
+                        _ = session.startDetecting()
                         triggerHaptic(.medium)
                     }
                 case .detecting:
@@ -120,6 +116,30 @@ struct ScannerView: View {
             ProgressView(value: progress).tint(.blue).frame(maxWidth: 300)
             Text("Keep the app open").font(.caption).foregroundStyle(.white.opacity(0.65))
         }.padding(18).background(RoundedRectangle(cornerRadius: 18).fill(.black.opacity(0.72))).padding(.horizontal, 24)
+    }
+
+    private var tipsCard: some View {
+        let tips: [(String, String)] = [
+            ("light.max", "Use bright, even lighting"),
+            ("arrow.triangle.2.circlepath", "Orbit the object slowly"),
+            ("cube.transparent", "Choose textured surfaces"),
+            ("ruler", "Stay 30-60 cm away"),
+            ("hand.raised", "Keep the object still"),
+            ("repeat", "Use multiple passes for better results")
+        ]
+        return VStack(alignment: .leading, spacing: 12) {
+            Text("Scanning Tips").font(.headline).foregroundStyle(.white)
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 12) {
+                    ForEach(tips, id: \.0) { icon, text in
+                        VStack(spacing: 8) {
+                            Image(systemName: icon).font(.title2).foregroundStyle(.blue)
+                            Text(text).font(.caption).foregroundStyle(.white.opacity(0.8)).multilineTextAlignment(.center)
+                        }.frame(width: 80)
+                    }
+                }.padding(.horizontal, 8)
+            }
+        }.padding(16).background(RoundedRectangle(cornerRadius: 16).fill(.black.opacity(0.6))).padding(.horizontal, 20)
     }
 
     private func startSession() {
